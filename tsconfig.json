@@ -42,6 +42,7 @@
 //     "skipLibCheck": true,
 //   }
 // }
+
 {
   "compilerOptions": {
     "target": "ES2020",
@@ -54,5 +55,8 @@
     "skipLibCheck": true,
     "outDir": "./dist"
   },
-  "include": ["src", "index.ts"]
+  "include": ["src", "server.ts"]
 }
+
+
+

@@ -1,4 +1,4 @@
-import { DataType, DataTypes, Model } from "sequelize";
+import { DataTypes, Model } from "sequelize";
 import {sequelize} from '../config/db';
 import {Role} from './role'
 
@@ -7,6 +7,8 @@ export class User extends Model{
     declare username : string;
     declare email : string;
     declare password: string;
+
+    declare Role?: Role;
 }
 
 User.init(
@@ -20,5 +22,5 @@ User.init(
 
 );
 
-User.belongsTo(Role, {foreignKey: 'roleId'});
-Role.hasMany(User, {foreignKey: 'roleId'});
+// User.belongsTo(Role, {foreignKey: 'roleId'});
+// Role.hasMany(User, {foreignKey: 'roleId'});
