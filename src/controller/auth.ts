@@ -24,7 +24,3 @@ export class AuthController extends AuthService {
         }
     }
 }
-
-const authController = new AuthController();
-export const register = authController.registerc;
-export const login = authController.loginc;

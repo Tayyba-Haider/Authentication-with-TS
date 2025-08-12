@@ -7,6 +7,7 @@ const allowedExt = new Set(['.png', '.pdf', '.doc', '.docx']);
 const storage = multer.memoryStorage();
 
 const fileFilter = (req: Request, file: Express.Multer.File, callb: FileFilterCallback) => {
+  console.log("i got there");
   const ext = path.extname(file.originalname).toLowerCase();
   if (!allowedExt.has(ext)) {
     return callb(new Error('File type not allowed. Only allowed: png, pdf, doc, docx'));
